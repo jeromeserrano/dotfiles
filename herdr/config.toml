@@ -27,8 +27,9 @@ agent_panel_scope = "all"
 agent_panel_sort = "priority"
 
 [ui.sidebar.agents]
-# Keep each agent on one line; omit the agent implementation name (codex/claude).
-rows = [["state_icon", "machine", "workspace", "tab"]]
+# Keep each agent on one line; omit the agent implementation name (codex/claude)
+# and the machine (the machines tree above already groups spaces by machine).
+rows = [["state_icon", "workspace", "tab"]]
 
 [ui.sidebar.spaces]
 # Keep each space on one line; omit branch and Git status details.
